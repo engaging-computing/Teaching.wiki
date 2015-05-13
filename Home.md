@@ -2,7 +2,7 @@ This is a description for the iSENSE.java wrapper for the iSENSE java API.
 
 **Functions**
 
-1.void iSENSE(int projectID, String userName, String passWord, String name )
+1. void iSENSE(int projectID, String userName, String passWord, String name )
 
 This is a constructor for the iSENSE class. It takes a project ID to know which project is being worked with, a username and password to log a user in, and a name to call the data set.
 
@@ -15,6 +15,7 @@ This is the second constructor for the iSENSE class. It works the same as the fi
 This is a private function that both constructors call. It initializes all the member data that both constructors have in common. It also creates an instance of the API and sets useDev to true currently. Next, it grabs the fields from the selected project on iSENSE and stores them in the member variable m_fields. It then stores the field name and ID number into hash maps so they can be accessed separately later.
 
 4. void uploadDataSet(String dataSetName)
+
 This function uploads the data set. It takes a single string which is the name of the data set. It calls the API function of the same name which uses the member variables projectID, JSONObject colData, and the data set name. It then clears the JSONObject data so more data can then be put in it as the user pleases.
 
 5. void uploadConKey( String dataSetName )
