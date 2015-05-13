@@ -23,11 +23,14 @@ This function uploads the data set. It takes a single string which is the name o
 This function does the same as the previous one, except it uses a contributor key to upload the data. The API function uploadDataSet will take the member variable contribKey on top of the other parameters in this case.
 
 6. ArrayList getFields()
+
 This function will get the fields from the designated project and store them in an ArrayList. This would allow the user to see which fields the project has and in what order to upload the data so it matches with the proper field.
 
 7. void putData (ArrayList fields, ArrayList<?> userData)
+
 This function "puts" or stores the data in a JSONObject so it can be properly uploaded to the website. It takes an ArrayList fields, which is the fields taken from the selected project. Also, it takes an ArrayList of any type which is the user's data. This way the user can upload various types of data.
 
 8. JSONObject getDataSet(int dsID)
+
 This function pulls down a specified data set from a project from the website. It takes an int dsID which specifies which data set to pull down. It stores the data in a JSONObject and can be printed out as "Field name" : "Data".
 
